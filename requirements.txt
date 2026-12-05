@@ -1,0 +1,12 @@
+roboflow
+autodistill
+autodistill-owl-vit
+supervision
+opencv-python
+gradio
+torch
+transformers
+pillow
+numpy
+imageio-ffmpeg
+opencv-python
