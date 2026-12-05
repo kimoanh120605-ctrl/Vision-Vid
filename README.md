@@ -9,9 +9,8 @@ Lần chạy đầu sẽ tải trọng số OWL-ViT (~vài trăm MB), cần Inte
 
 ## Chạy
 ```
-python detect.py --source anh.jpg --prompt "a red apple=apple" --prompt "a person wearing a helmet=helmet"
-python detect.py --source 0 --prompt "a water bottle" --show
-python detect.py --source video.mp4 --prompt "a car" --skip 5
+python app.py
+hoặc bấm nút tam giác trên cùng để run
 ```
 Kết quả lưu trong thư mục `output/`.
 
